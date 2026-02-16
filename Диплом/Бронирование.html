@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Бронирование - Gourmet Network</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="Restoran.html" class="logo">Gourmet<span>Network</span></a>
+                <ul class="nav-menu">
+                    <li><a href="Restoran.html" class="nav-link">Главная</a></li>
+                    <li><a href="Menu.html" class="nav-link">Меню</a></li>
+                    <li><a href="Бронирование.html" class="nav-link active">Бронирование</a></li>
+                    <li><a href="Контакты.html" class="nav-link">Контакты</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+        <section class="page-header">
+            <div class="container">
+                <h1>Бронирование столика</h1>
+                <p>Забронируйте столик в любом из наших ресторанов онлайн</p>
+            </div>
+        </section>
+        <section class="booking-section">
+            <div class="container">
+                <div class="booking-form-container">
+                    <form id="bookingForm" class="booking-form">
+                        <div class="form-group">
+                            <label for="restaurant">Выберите ресторан</label>
+                            <select name="restaurant" id="restaurant" required>
+                            <option value="" disabled selected>Выберите ресторан</option>
+                            <option value="La Bella Vista">La Bella Vista (Итальянский)</option>
+                            <option value="Sakura Garden">Sakura Garden (Японский)</option>
+                            <option value="Le Bistro Français">Le Bistro Français (Французский)</option>
+                            <option value="Fire & Smoke">Fire & Smoke (Стейк-хаус)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="date">Дата посещения</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time">Время</label>
+                            <select id="time" name="time" required>
+                            <option value="" disabled selected>Выберите время</option>
+                            <option value="12:00">12:00</option>
+                            <option value="13:00">13:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="17:00">17:00</option>
+                            <option value="18:00">18:00</option>
+                            <option value="19:00">19:00</option>
+                            <option value="20:00">20:00</option>
+                            <option value="21:00">21:00</option>
+                            <option value="22:00">22:00</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="guests">Количество гостей</label>
+                            <select name="guests" id="guests" required>
+                                <option value="" disabled selected>Выберите количество</option>
+                                <option value="1">1 человек</option>
+                                <option value="2">2 человека</option>
+                                <option value="3">3 человека</option>
+                                <option value="4">4 человека</option>
+                                <option value="5">5 человек</option>
+                                <option value="6">6 человек</option>
+                                <option value="7">7 человек</option>
+                                <option value="8">8 человек</option>
+                                <option value="9">9 человек</option>
+                                <option value="10">10 человек</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" name="name" required placeholder="Введите ваше имя">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Номер телефона</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+7 (XXX) XXX-XX-XX">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="example@mail.ru">
+                        </div>
+                        <div class="form-group">
+                            <label for="specialRequests">Особые пожелания</label>
+                            <textarea name="specialRequests" id="specialRequests" rows="4" placeholder="Укажите особые пожелания(аллергия, праздник и т.д)"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-booking">Забронировать столик</button>
+                    </form>
+                    <div class="booking-info">
+                        <h3>Информация о бронирование</h3>
+                        <ul>
+                            <li><i class="fas fa-check-circle"></i>Бронирование подтверждается в течении 30 минут</li>
+                            <li><i class="fas fa-clock"></i>При опоздании более чем на 15 минут бронь аннулируется</li>
+                            <li><i class="fas fa-user-friends"></i>Для компаний более 8 человек просьба звонить по телефону</li>
+                            <li><i class="fas fa-birthday-cake"></i>сообщите нам, если у вас праздник - мы подготовим подарок</li>
+                        </ul>
+                        <div class="contact-info-card">
+                            <h4>Есть вопросы?</h4>
+                            <p>Позвоните нам для уточнения деталей</p>
+                            <div class="phone-number">
+                                <i class="fas fa-phone-alt"></i>
+                                <span>+7 (495) 123-45-67</span>
+                            </div>
+                            <p>Ежедневно с 10:00 до 22:00</p>
+                        </div>
+                    </div>
+                </div>
+        </section>
+        <footer class="footer">
+            <div class="contact-info-card">
+                <div class="footer-content">
+                    <div class="footer-column">
+                        <h3>Gourmet Network</h3>
+                        <p>Сеть ресторанов, предлагающая изысканные блюда со всего вмире в уютной атмосфере</p>
+                        <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Рестораны</h3>
+                        <ul>
+                        <li><a href="#">La Bella Vista</a></li>
+                        <li><a href="#">Sakura Garden</a></li>
+                        <li><a href="#">Le Bistro Français</a></li>
+                        <li><a href="#">Fire & Smoke</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Навигация</h3>
+                        <ul>
+                            <li><a href="Restoran.html">Главная</a></li>
+                            <li><a href="Menu.html">Меню</a></li>
+                            <li><a href="Бронирование.html">Бронирование</a></li>
+                            <li><a href="Контакты.html">Контакты</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Контакты</h3>
+                        <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@gourmetnetwork.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Гастрономическая, 15</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-botton">
+                    <p>&copy; 2026 Gourmet Network. Все права защищены</p>
+                </div>
+            </div>
+        </footer>
+        <script src="скрипт.js"></script>
+    </body>
+</html>

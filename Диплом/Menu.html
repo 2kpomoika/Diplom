@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню - Gourmet Network</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="Restoran.html" class="logo">Gourmet<span>Network</span></a>
+            <ul class="nav-menu">
+                <li><a href="Restoran.html" class="nav-link">Главная</a></li>
+                <li><a href="Menu.html" class="nav-link active">Меню</a></li>
+                <li><a href="Бронирование.html" class="nav-link">Бронирование</a></li>
+                <li><a href="Контакты.html" class="nav-link">Контакты</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+    <section class="page-header">
+        <div class="container">
+            <h1>Наше меню</h1>
+            <p>Выберите ресторан, чтобы увидеть его меню</p>
+        </div>
+    </section>
+    <section class="menu-section">
+        <div class="container">
+            <div class="restaurant-selector">
+                <button class="restaurant-tab active" data-restaurant="italian">La Bella Vista</button>
+                <button class="restaurant-tab" data-restaurant="japanese">Sakura Garden</button>
+                <button class="restaurant-tab" data-restaurant="french">Le Bistro Français</button>
+                <button class="restaurant-tab" data-restaurant="steakhouse">Fire & Smoke</button>
+            </div>
+            <div class="restaurant-menu active" id="italian-menu">
+                <h2 class="menu-title">La Bella Vista - Итальянская кухня</h2>
+                <div class="menu-category">
+                    <h3><i class="fas fa-pizza-slice"></i> Закуски</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Брускетта с томатами</h4>
+                            <span class="item-price">450 ₽</span>
+                        </div>
+                        <p>Хрустящий хлеб с сочными томатами, базиликом и оливковым маслом</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Карпаччо из говядины</h4>
+                            <span class="item-price">780 ₽</span>
+                        </div>
+                        <p>Тонко нарезанная говядина с рукколой, пармезаном и лимонным соусом</p>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3><i class="fas fa-utensils"></i> Основные блюда</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Паста Карбонара</h4>
+                            <span class="item-price">850 ₽</span>
+                        </div>
+                        <p>Спагетти с беконом, яичным соусом и пармезаном</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Пицца "Маргарита"</h4>
+                            <span class="item-price">750 ₽</span>
+                        </div>
+                        <p>Тонкое тесто, томатный соус, моцарелла и базилик</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Осьминог на гриле</h4>
+                        <span class="item-price">1200 ₽</span>
+                        </div>
+                        <p>Нежный осьминог с картофельным пюре и лимонным соусом</p>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3><i class="fas fa-glass-cheers"></i> Десерты</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Тирамису</h4>
+                            <span class="item-price">550 ₽</span>
+                        </div>
+                        <p>Классический итальянский десерт с маскарпоне и кофе</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Панна котта</h4>
+                            <span class="item-price">480 ₽</span>
+                        </div>
+                        <p>Нежный сливочный десерт с ягодным соусом</p>
+                    </div>
+                </div>
+            </div>
+            <div class="restaurant-menu" id="japanese-menu">
+                <h2 class="menu-title">Sakura Garden - Японская кухня</h2>
+                <div class="menu-category">
+                    <h3><i class="fas fa-fish"></i> Суши и роллы</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Филадельфия</h4>
+                            <span class="item-price">950 ₽</span>
+                        </div>
+                        <p>Ролл с лососем, сливочным сыром и огурцом</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Суши с тунцом</h4>
+                            <span class="item-price">180 ₽/шт</span>
+                        </div>
+                        <p>Свежий тунец на рисовой подушке</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Калифорния с угрем</h4>
+                            <span class="item-price">850 ₽</span>
+                        </div>
+                        <p>Ролл с угрем, авокадо и икрой летучей рыбы</p>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3><i class="fas fa-fire"></i> Горячие блюда</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Рамен с курицей</h4>
+                            <span class="item-price">750 ₽</span>
+                        </div>
+                        <p>Японский суп с лапшой, курицей и овощами</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Тэмпура с креветками</h4>
+                            <span class="item-price">890 ₽</span>
+                        </div>
+                        <p>Хрустящие креветки в кляре с соусом тэнцую</p>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3><i class="fas fa-leaf"></i> Салаты</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Салат "Чука"</h4>
+                            <span class="item-price">450 ₽</span>
+                        </div>
+                        <p>Морские водоросли с кунжутным соусом</p>
+                    </div>
+                </div>
+            </div>
+            <div class="restaurant-menu" id="french-menu">
+                <h2 class="menu-title">Le Bistro Français - Французская кухня</h2>
+                <div class="menu-category">
+                    <h3><i class="fas fa-bread-slice"></i> Закуски</h3>
+                <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Фуа-гра</h4>
+                            <span class="item-price">2100 ₽</span>
+                        </div>
+                        <p>Печень гуся с ягодным соусом и тостами</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Луковый суп</h4>
+                            <span class="item-price">650 ₽</span>
+                        </div>
+                        <p>Классический французский суп с сырной корочкой</p>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3><i class="fas fa-drumstick-bite"></i> Основные блюда</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Утиная ножка конфи</h4>
+                            <span class="item-price">1450 ₽</span>
+                        </div>
+                        <p>Утка, томленная в собственном жире с картофелем</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Бёф бургиньон</h4>
+                            <span class="item-price">1250 ₽</span>
+                        </div>
+                        <p>Тушеная говядина в красном вине с овощами</p>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3><i class="fas fa-cheese"></i> Сырная тарелка</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Ассорти сыров</h4>
+                            <span class="item-price">950 ₽</span>
+                        </div>
+                        <p>Подборка французских сыров с орехами и медом</p>
+                    </div>
+                </div>
+            </div>
+            <div class="restaurant-menu" id="steakhouse-menu">
+                <h2 class="menu-title">Fire & Smoke - Стейк-хаус</h2>
+                <div class="menu-category">
+                    <h3><i class="fas fa-bacon"></i> Мясные блюда</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Рибей стейк</h4>
+                            <span class="item-price">2200 ₽</span>
+                        </div>
+                        <p>Стейк из мраморной говядины на кости, 400г</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Бараньи ребрышки</h4>
+                            <span class="item-price">1600 ₽</span>
+                        </div>
+                        <p>Ребрышки на гриле с розмарином и тимьяном</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Бургер "Black Angus"</h4>
+                            <span class="item-price">950 ₽</span>
+                        </div>
+                        <p>Бургер из мяса Black Angus с беконом и сыром чеддер</p>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3><i class="fas fa-wine-glass-alt"></i> Гарниры</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Картофель по-деревенски</h4>
+                            <span class="item-price">350 ₽</span>
+                        </div>
+                        <p>С чесноком и зеленью</p>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Овощи гриль</h4>
+                            <span class="item-price">450 ₽</span>
+                    </div>
+                        <p>Сезонные овощи на гриле</p>
+                    </div>
+                </div>
+                <div class="menu-category">
+                    <h3><i class="fas fa-pepper-hot"></i> Соусы</h3>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Барбекю</h4>
+                            <span class="item-price">150 ₽</span>
+                        </div>
+                    </div>
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4>Песто</h4>
+                            <span class="item-price">150 ₽</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="cta-section">
+        <div class="container">
+            <h2>Понравилось меню?</h2>
+            <p>Забронируйте столик в выбранном ресторане прямо сейчас</p>
+            <a href="Бронирование.html" class="btn-primary">Забронировать столик</a>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Gourmet Network</h3>
+                    <p>Сеть ресторанов, предлагающая изысканные блюда со всего мира в уютной атмосфере.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Рестораны</h3>
+                    <ul>
+                        <li><a href="#">La Bella Vista</a></li>
+                        <li><a href="#">Sakura Garden</a></li>
+                        <li><a href="#">Le Bistro Français</a></li>
+                        <li><a href="#">Fire & Smoke</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="Restoran.html">Главная</a></li>
+                        <li><a href="Menu.html">Меню</a></li>
+                        <li><a href="Бронирование.html">Бронирование</a></li>
+                        <li><a href="Контакты.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@gourmetnetwork.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Гастрономическая, 15</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Gourmet Network. Все права защищены.</p>
+                <p>Сайт создан для дипломного проекта</p>
+            </div>
+        </div>
+    </footer>
+    <script src="скрипт.js"></script>
+</body>
+</html>

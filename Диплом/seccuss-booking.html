@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Бронирование подтверждено - Gourmet Network</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;500&display=swap">
+    </head>
+    <body>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="Restoran.html" class="logo">Gourmet<span>Network</span></a>
+                <ul class="nav-menu">
+                    <li><a href="Restoran.html" class="nav-link">Главная</a></li>
+                    <li><a href="Menu.html" class="nav-link">Меню</a></li>
+                    <li><a href="Бронирование.html" class="nav-link">Бронирование</a></li>
+                    <li><a href="Контакты.html" class="nav-link">Контакты</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+        <section class="page-header">
+            <div class="container">
+                <h1>Спасибо за бронирование!</h1>
+                <p>Ваш столик успешно забронирован. Детали бронирования:</p>
+            </div>
+        </section>
+        <section class="booking-success-section">
+            <div class="container">
+                <div class="success-card">
+                    <div class="success-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h2>Бронирование подтверждено</h2>
+                    <div class="booking-detsils" id="bookingDetsils">
+
+                    </div>
+                    <div class="success-actions">
+                        <a href="Restoran.html" class="btn-primary">На главную</a>
+                        <a href="Menu.html" class="btn-primary">Посмотреть меню</a>
+                    </div>
+                    <p class="success-note">Детали бронирование также отправлены на ваш email.</p>
+                </div>
+            </div>
+        </section>
+        <footer class="footer">
+            <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Gourmet Network</h3>
+                    <p>Сеть ресторанов, предлагающая изысканные блюда со всего мира в уютной атмосфере.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Рестораны</h3>
+                    <ul>
+                        <li><a href="#">La Bella Vista</a></li>
+                        <li><a href="#">Sakura Garden</a></li>
+                        <li><a href="#">Le Bistro Français</a></li>
+                        <li><a href="#">Fire & Smoke</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Навигация</h3>
+                    <ul>
+                        <li><a href="Restoran.html">Главная</a></li>
+                        <li><a href="Menu.html">Меню</a></li>
+                        <li><a href="Бронирование.html">Бронирование</a></li>
+                        <li><a href="Контакты.html">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Контакты</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                        <li><i class="fas fa-envelope"></i> info@gourmetnetwork.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Гастрономическая, 15</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Gourmet Network. Все права защищены.</p>
+                <p>Сайт создан для дипломного проекта</p>
+            </div>
+        </div>
+        </footer>
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                const bookingData= sessionStorage.getItem('lastBooking');
+                if (bookingData) {
+                    const data = JSON.parse(bookingData);
+                    detailsDiv.innerHTML = `
+                    <p><strong>Ресторан:</strong> ${data.restaurant}</p>
+                    <p><strong>Дата:</strong> ${data.date}</p>
+                    <p><strong>Время:</strong> ${data.time}</p>
+                    <p><strong>Количество гостей:</strong> ${data.guests}</p>
+                    <p><strong>Имя:</strong> ${data.name}</p>
+                    <p><strong>Телефон:</strong> ${data.phone}</p>
+                    <p><strong>Email:</strong> ${data.email}</p>
+                    ${data.specialRequests ? <p><strong>Особые пожелания:</strong> ${data.specialRequests}</p> : ''}
+                `;
+                sessionStorage.removeItem('lastBooking');
+                } else {
+                    document.getElementById('bookingDetails').innerHTML = '<p>Информация о бронировании отсутствует. Пожалуйста, забронируйте столик через форму.</p>';
+                }
+            });
+        </script>
+        <script src="скрипт.js"></script>
+    </body>
+</html>
